@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+# Secrets
+.env
+.env.local
+
+# App runtime data
+qdrant_storage/
+uploads/
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
